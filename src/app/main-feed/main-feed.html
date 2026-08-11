@@ -1,0 +1,215 @@
+<div class="feedback-container">
+  <app-side-bar></app-side-bar>
+  <div class="main-content">
+
+    <!-- Top Navigation -->
+    <div class="top-nav">
+      <div class="search-bar">
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-search search-icon" viewBox="0 0 16 16">
+          <path d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001q.044.06.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1 1 0 0 0-.115-.1zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0"/>
+        </svg>
+        <input type="text" placeholder="Search courses, lecturers, issues...">
+      </div>
+      <div class="user-actions">
+        <div class="notification">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-bell" viewBox="0 0 16 16">
+            <path d="M8 16a2 2 0 0 0 2-2H6a2 2 0 0 0 2 2M8 1.918l-.797.161A4 4 0 0 0 4 6c0 .628-.134 2.197-.459 3.742-.16.767-.376 1.566-.663 2.258h10.244c-.287-.692-.502-1.49-.663-2.258C12.134 8.197 12 6.628 12 6a4 4 0 0 0-3.203-3.92zM14.22 12c.223.447.481.801.78 1H1c.299-.199.557-.553.78-1C2.68 10.2 3 6.88 3 6c0-2.42 1.72-4.44 4.005-4.901a1 1 0 1 1 1.99 0A5 5 0 0 1 13 6c0 .88.32 4.2 1.22 6"/>
+          </svg>
+          <span class="dot"></span>
+        </div>
+        <div class="profile">
+          <div class="profile-info">
+            <span class="name">Verified Student</span>
+          </div>
+          <div class="avatar">
+            <img src="https://i.pravatar.cc/150?img=11" alt="Avatar">
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Main Content Header -->
+    <div class="header-section">
+      <h1>Main Feed</h1>
+      <p class="subtitle">Stay updated with the latest course reviews and department activities.</p>
+    </div>
+
+    <!-- Navigation Tabs -->
+    <div class="tabs-container">
+      <div class="tabs">
+        <a href="#" class="tab active">Courses</a>
+        <a href="#" class="tab">My Activity</a>
+      </div>
+    </div>
+
+    <div class="feed-layout">
+      <!-- Left Column: Courses -->
+      <div class="courses-grid">
+
+        <!-- Course Card 1 -->
+        <div class="course-card">
+          <div class="course-card-header">
+            <span class="course-code code-blue">CSC 301</span>
+            <span class="course-rating">
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="#fbbf24" class="bi bi-star-fill" viewBox="0 0 16 16">
+                <path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"/>
+              </svg>
+              4.8
+            </span>
+          </div>
+          <h2 class="course-title">Web Development</h2>
+          <p class="course-lecturer">
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="currentColor" class="bi bi-person" viewBox="0 0 16 16">
+              <path d="M8 8a3 3 0 1 0 0-6 3 3 0 0 0 0 6zm2-3a2 2 0 1 1-4 0 2 2 0 0 1 4 0zm4 8c0 1-1 1-1 1H3s-1 0-1-1 1-4 6-4 6 3 6 4zm-1-.004c-.001-.246-.154-.986-.832-1.664C11.516 10.68 10.289 10 8 10c-2.29 0-3.516.68-4.168 1.332-.678.678-.83 1.418-.832 1.664h10z"/>
+            </svg>
+            Dr. Alan Turing
+          </p>
+          <div class="course-review-snippet">
+            "Excellent structure. The React modules were challenging but..."
+            <br>
+            <span class="review-author">- Anonymous Senior</span>
+          </div>
+          <button class="btn-write-review solid-blue">
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="currentColor" class="bi bi-pencil-square" viewBox="0 0 16 16">
+              <path d="M15.502 1.94a.5.5 0 0 1 0 .706L14.459 3.69l-2-2L13.502.646a.5.5 0 0 1 .707 0l1.293 1.293zm-1.75 2.456-2-2L4.939 9.21a.5.5 0 0 0-.121.196l-.805 2.414a.25.25 0 0 0 .316.316l2.414-.805a.5.5 0 0 0 .196-.12l6.813-6.814z"/>
+              <path fill-rule="evenodd" d="M1 13.5A1.5 1.5 0 0 0 2.5 15h11a1.5 1.5 0 0 0 1.5-1.5v-6a.5.5 0 0 0-1 0v6a.5.5 0 0 1-.5.5h-11a.5.5 0 0 1-.5-.5v-11a.5.5 0 0 1 .5-.5H9a.5.5 0 0 0 0-1H2.5A1.5 1.5 0 0 0 1 2.5v11z"/>
+            </svg>
+            Write Review
+          </button>
+        </div>
+
+        <!-- Course Card 2 -->
+        <div class="course-card">
+          <div class="course-card-header">
+            <span class="course-code code-green">CSC 302</span>
+            <span class="course-rating">
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="#fbbf24" class="bi bi-star-fill" viewBox="0 0 16 16">
+                <path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"/>
+              </svg>
+              4.2
+            </span>
+          </div>
+          <h2 class="course-title">Database Systems</h2>
+          <p class="course-lecturer">
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="currentColor" class="bi bi-person" viewBox="0 0 16 16">
+              <path d="M8 8a3 3 0 1 0 0-6 3 3 0 0 0 0 6zm2-3a2 2 0 1 1-4 0 2 2 0 0 1 4 0zm4 8c0 1-1 1-1 1H3s-1 0-1-1 1-4 6-4 6 3 6 4zm-1-.004c-.001-.246-.154-.986-.832-1.664C11.516 10.68 10.289 10 8 10c-2.29 0-3.516.68-4.168 1.332-.678.678-.83 1.418-.832 1.664h10z"/>
+            </svg>
+            Prof. Edgar Codd
+          </p>
+          <div class="course-review-snippet">
+            "The SQL assignments are very practical. Exams are tough but..."
+            <br>
+            <span class="review-author">- Anonymous Junior</span>
+          </div>
+          <button class="btn-write-review outline-blue">
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="currentColor" class="bi bi-pencil-square" viewBox="0 0 16 16">
+              <path d="M15.502 1.94a.5.5 0 0 1 0 .706L14.459 3.69l-2-2L13.502.646a.5.5 0 0 1 .707 0l1.293 1.293zm-1.75 2.456-2-2L4.939 9.21a.5.5 0 0 0-.121.196l-.805 2.414a.25.25 0 0 0 .316.316l2.414-.805a.5.5 0 0 0 .196-.12l6.813-6.814z"/>
+              <path fill-rule="evenodd" d="M1 13.5A1.5 1.5 0 0 0 2.5 15h11a1.5 1.5 0 0 0 1.5-1.5v-6a.5.5 0 0 0-1 0v6a.5.5 0 0 1-.5.5h-11a.5.5 0 0 1-.5-.5v-11a.5.5 0 0 1 .5-.5H9a.5.5 0 0 0 0-1H2.5A1.5 1.5 0 0 0 1 2.5v11z"/>
+            </svg>
+            Write Review
+          </button>
+        </div>
+
+        <!-- Course Card 3 -->
+        <div class="course-card">
+          <div class="course-card-header">
+            <span class="course-code code-orange">MTH 201</span>
+            <span class="course-rating">
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="#fbbf24" class="bi bi-star-fill" viewBox="0 0 16 16">
+                <path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"/>
+              </svg>
+              3.9
+            </span>
+          </div>
+          <h2 class="course-title">Linear Algebra</h2>
+          <p class="course-lecturer">
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="currentColor" class="bi bi-person" viewBox="0 0 16 16">
+              <path d="M8 8a3 3 0 1 0 0-6 3 3 0 0 0 0 6zm2-3a2 2 0 1 1-4 0 2 2 0 0 1 4 0zm4 8c0 1-1 1-1 1H3s-1 0-1-1 1-4 6-4 6 3 6 4zm-1-.004c-.001-.246-.154-.986-.832-1.664C11.516 10.68 10.289 10 8 10c-2.29 0-3.516.68-4.168 1.332-.678.678-.83 1.418-.832 1.664h10z"/>
+            </svg>
+            Dr. Grace Hopper
+          </p>
+          <div class="course-review-snippet">
+            "Heavy workload but highly rewarding. The matrices..."
+            <br>
+            <span class="review-author">- Anonymous Sophomore</span>
+          </div>
+          <button class="btn-write-review outline-blue" routerLink="feedback">
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="currentColor" class="bi bi-pencil-square" viewBox="0 0 16 16">
+              <path d="M15.502 1.94a.5.5 0 0 1 0 .706L14.459 3.69l-2-2L13.502.646a.5.5 0 0 1 .707 0l1.293 1.293zm-1.75 2.456-2-2L4.939 9.21a.5.5 0 0 0-.121.196l-.805 2.414a.25.25 0 0 0 .316.316l2.414-.805a.5.5 0 0 0 .196-.12l6.813-6.814z"/>
+              <path fill-rule="evenodd" d="M1 13.5A1.5 1.5 0 0 0 2.5 15h11a1.5 1.5 0 0 0 1.5-1.5v-6a.5.5 0 0 0-1 0v6a.5.5 0 0 1-.5.5h-11a.5.5 0 0 1-.5-.5v-11a.5.5 0 0 1 .5-.5H9a.5.5 0 0 0 0-1H2.5A1.5 1.5 0 0 0 1 2.5v11z"/>
+            </svg>
+            Write Review
+          </button>
+        </div>
+
+      </div>
+
+      <!-- Right Column: Live Activity -->
+      <div class="side-feed">
+        <div class="live-activity-card">
+          <div class="activity-header">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-clock-history" viewBox="0 0 16 16">
+              <path d="M8.515 1.019A7 7 0 0 0 8 1V0a8 8 0 0 1 .589.022l-.074.997zm2.004.45a7.003 7.003 0 0 0-.985-.299l.219-.976c.383.086.76.2 1.126.342l-.36.933zm1.37.71a7.01 7.01 0 0 0-.439-.27l.493-.87a8.025 8.025 0 0 1 1.079.79l-.636.772a6.994 6.994 0 0 0-.497-.422zm1.218 1.144a6.995 6.995 0 0 0-.458-.458l.772-.636c.264.32.502.666.71 1.033l-.87.493c-.04-.15-.09-.297-.154-.432zm.987 1.349c.143.328.257.674.341 1.033l-.975.22a6.996 6.996 0 0 0-.297-.985l.931-.268zm.372 1.455c.026.33.04.665.04 1.004a8 8 0 0 1-.04 1.004l-.997-.074a7.002 7.002 0 0 0 .04-.93c0-.315-.014-.627-.04-.93l.997-.074zm-.372 1.455a7.01 7.01 0 0 0-.341 1.033l-.931-.268c.08-.31.18-.613.297-.985l.975.22zm-.987 1.349c-.143.328-.312.645-.497.94l-.87-.493c.123-.228.228-.468.314-.716l.953.269zm-1.218 1.144a6.994 6.994 0 0 0-.458.458l.636.772c.32-.264.666-.502 1.033-.71l-.493-.87a7.012 7.012 0 0 0-.718-.54zm-1.37.71a6.996 6.996 0 0 0-1.033.341l-.22-.975c.31-.08.613-.18.985-.297l.268.931zm-1.455.372c-.328.026-.665.04-1.004.04a7.99 7.99 0 0 1-1.004-.04l.074-.997c.303.026.615.04.93.04.315 0 .627-.014.93-.04l.074.997zm-1.455-.372a7.003 7.003 0 0 0-1.033-.341l.22-.975c.31.08.613.18.985.297l-.268.931zm-1.349-.987c-.328-.143-.645-.312-.94-.497l.493-.87c.228.123.468.228.716.314l-.269.953zm-1.144-1.218a6.994 6.994 0 0 0 .458-.458l-.772-.636a8.025 8.025 0 0 1-.71 1.033l.87.493c.045-.155.097-.306.154-.452zm-.71-1.37a6.996 6.996 0 0 0-.341-1.033l.975-.22c.08.31.18.613.297.985l-.931.268zm-.372-1.455A8 8 0 0 1 1 8a8 8 0 0 1 .04-1.004l.997.074A7.002 7.002 0 0 0 2 8c0 .315.014.627.04.93l-.997.074zM8 4.5a.5.5 0 0 0-.5.5v3.525l2.678 1.545a.5.5 0 0 0 .5-.866L8.5 7.938V5a.5.5 0 0 0-.5-.5z"/>
+            </svg>
+            Live Activity
+          </div>
+          <div class="activity-list">
+
+            <!-- Item 1 -->
+            <div class="activity-item">
+              <div class="activity-icon icon-purple">
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="currentColor" class="bi bi-chat-left-text-fill" viewBox="0 0 16 16">
+                  <path d="M0 2a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H4.414a1 1 0 0 0-.707.293L.854 15.146A.5.5 0 0 1 0 14.793V2zm3.5 1a.5.5 0 0 0 0 1h9a.5.5 0 0 0 0-1h-9zm0 2.5a.5.5 0 0 0 0 1h9a.5.5 0 0 0 0-1h-9zm0 2.5a.5.5 0 0 0 0 1h5a.5.5 0 0 0 0-1h-5z"/>
+                </svg>
+              </div>
+              <div class="activity-content">
+                <span class="activity-title">Anonymous review added</span>
+                <p class="activity-text">"ENG 101 literature choices were fantastic this semester..."</p>
+                <span class="activity-time">2 mins ago</span>
+              </div>
+            </div>
+
+            <!-- Item 2 -->
+            <div class="activity-item">
+              <div class="activity-icon icon-red">
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="currentColor" class="bi bi-exclamation-triangle-fill" viewBox="0 0 16 16">
+                  <path d="M8.982 1.566a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566zM8 5c.535 0 .954.462.9.995l-.35 3.507a.552.552 0 0 1-1.1 0L7.1 5.995A.905.905 0 0 1 8 5zm.002 6a1 1 0 1 1 0 2 1 1 0 0 1 0-2z"/>
+                </svg>
+              </div>
+              <div class="activity-content">
+                <span class="activity-title">New issue logged</span>
+                <p class="activity-text">Broken Projector in LT2. Display flickers intermittently.</p>
+                <span class="activity-time">15 mins ago</span>
+              </div>
+            </div>
+
+            <!-- Item 3 -->
+            <div class="activity-item">
+              <div class="activity-icon icon-green">
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="currentColor" class="bi bi-check-circle-fill" viewBox="0 0 16 16">
+                  <path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0zm-3.97-3.03a.75.75 0 0 0-1.08.022L7.477 9.417 5.384 7.323a.75.75 0 0 0-1.06 1.06L6.97 11.03a.75.75 0 0 0 1.079-.02l3.992-4.99a.75.75 0 0 0-.01-1.05z"/>
+                </svg>
+              </div>
+              <div class="activity-content">
+                <span class="activity-title">Issue Resolved</span>
+                <p class="activity-text">CS Dept HVAC repaired in Lab 4.</p>
+                <span class="activity-time">1 hour ago</span>
+              </div>
+            </div>
+
+          </div>
+          <div class="activity-footer">
+            <a href="#">View all activity</a>
+          </div>
+        </div>
+
+        <div class="promo-card">
+          <div class="promo-content">
+            <h3>Library Hours Extended</h3>
+            <p>Open 24/7 during finals week.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
