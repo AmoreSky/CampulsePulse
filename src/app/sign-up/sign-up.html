@@ -36,7 +36,7 @@
     </div>
 
     <!-- Right Column (Form) -->
-    <div class="signup-form-panel">
+    <div class="signup-form-panel" [formGroup]="signUPForm">
       <div class="form-header">
         <h1>Create your account</h1>
         <p>Join the academic pulse of your university today.</p>
@@ -45,19 +45,19 @@
       <form class="signup-form">
         <div class="form-group">
           <label>Full Name</label>
-          <input type="text" placeholder="Alex Rivers" class="input-field" />
+          <input type="text" placeholder="Alex Rivers" class="input-field" formControlName="name" />
         </div>
         
         <div class="form-group">
           <label>University Email</label>
-          <input type="email" placeholder="student@university.edu" class="input-field" />
+          <input type="email" placeholder="student@university.edu" class="input-field" formControlName="email" />
           <p class="helper-text">Only .edu addresses are eligible for verified reviews.</p>
         </div>
 
         <div class="form-group">
           <label>Department</label>
           <div class="select-wrapper">
-            <select class="input-field">
+            <select class="input-field" formControlName="department">
               <option value="" disabled selected>Select your primary field</option>
               <option value="cs">Computer Science</option>
               <option value="eng">Engineering</option>
@@ -69,7 +69,7 @@
         <div class="form-row">
           <div class="form-group half-width">
             <label>Password</label>
-            <input type="password" placeholder="••••••••" class="input-field" />
+            <input type="password" placeholder="••••••••" class="input-field" formControlName="password"  />
           </div>
           <div class="form-group half-width">
             <label>Confirm</label>
@@ -84,7 +84,7 @@
           </label>
         </div>
 
-        <button type="submit" class="btn-submit">Create Account</button>
+        <button type="submit" class="btn-submit" (click)="signEmail()">Create Account</button>
       </form>
 
       <div class="signin-link">
